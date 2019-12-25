@@ -1,6 +1,6 @@
 # FAQ
 ## How to start development?
-
+TBD
 ## Thunderbird doesn't start after EDS Calendar Integration addon installation.
 EDS Calendar Integration starts synchronisation on Thunderbird startup.<br />
 If for some reason EDS Calendar Integration doesn't work on your machine, you might need to uninstall it manually.<br />
