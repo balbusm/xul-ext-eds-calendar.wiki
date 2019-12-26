@@ -1,6 +1,13 @@
-# FAQ
 ## How to start development?
+1. Create a file <br />
+  `<YOUR_THUNDERBIRD_PROFILE>/extensions/{e6696d02-466a-11e3-a162-04e36188709b}`<br />
+  Example: <br />
+ `/home/<MY_HOME>/.thunderbird/ak1vcja3.default-release/extensions/{e6696d02-466a-11e3-a162-04e36188709b}`
 
+2. In file `{e6696d02-466a-11e3-a162-04e36188709b}` add path to your repository.<br />
+   Example:<br />
+  ```/home/<MY_HOME>/xul-ext-eds-calendar```
+3. Start development in your favorite IDE
 
 ## Thunderbird doesn't start after EDS Calendar Integration addon installation.
 EDS Calendar Integration starts synchronisation on Thunderbird startup.<br />
