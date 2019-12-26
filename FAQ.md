@@ -1,6 +1,7 @@
 # FAQ
 ## How to start development?
-TBD
+
+
 ## Thunderbird doesn't start after EDS Calendar Integration addon installation.
 EDS Calendar Integration starts synchronisation on Thunderbird startup.<br />
 If for some reason EDS Calendar Integration doesn't work on your machine, you might need to uninstall it manually.<br />
@@ -9,9 +10,9 @@ https://support.mozilla.org/en-US/kb/cannot-remove-add-on-extension-or-theme#w_u
 
 Please raise an issue with description and logs. 
 
-## How to properly uninstall addon (Remove synchronized calendar entries)?
+## How to properly uninstall EDS Calendar Integration addon (Remove synchronised calendar entries)?
 
-Addon copies all your calendar entries to Evolution storage.<br />
+EDS Calendar Integration addon copies all your calendar entries to Evolution storage.<br />
 There are 2 options to clear synchronised entries
 
 **Option 1**
