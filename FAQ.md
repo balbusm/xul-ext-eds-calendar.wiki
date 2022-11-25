@@ -35,3 +35,6 @@ There are 2 options to clear synchronised entries
 - Go to calendar view (don't need to setup your account)
 - Remove all your calendars
 - It might be required to restart computer so system calendar will pick up changes
+
+## Known limitations
+* Currently tasks are not synchronized
